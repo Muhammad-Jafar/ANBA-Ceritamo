@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name" translatable="false">Ceritamo</string>
+    <string name="app_name_screen" translatable="false">•Ceritamo•</string>
+
+    <!-- AUTH SCREEN -->
+        <!-- Welcome screen -->
+        <string name="wel_screen_title">Selamat Datang,</string>
+        <string name="wel_screen_desc">Ceritamo adalah tempat anda berbagi momen</string>
+        <string name="wel_screen_login">Masuk</string>
+        <string name="wel_screen_signup">Daftar</string>
+        <string name="wel_screen_or">-- atau --</string>
+        <string name="wel_title_first">Momen</string>
+        <string name="wel_title_second">Memori</string>
+        <string name="wel_title_third">Berbagi</string>
+        <string name="wel_desc_first">Jangan lewatkan momen-momen berarti dalam hidupmu</string>
+        <string name="wel_desc_second">Abadikan mereka agar bisa diingat terus</string>
+        <string name="wel_desc_third">Ceritakan momenmu kepada dunia</string>
+
+        <!-- Login screen -->
+        <string name="log_screen_title">Masuk</string>
+        <string name="log_screen_text_name">Nama pengguna</string>
+        <string name="log_screen_text_email">Pos el</string>
+        <string name="log_screen_text_password">Kata sandi</string>
+        <string name="log_screen_textfield_name">Nama pengguna kamu</string>
+        <string name="log_screen_textfield_email">posel@example.com</string>
+        <string name="log_screen_textfield_password">Kata sandi kamu</string>
+        <string name="log_screen_text_first_time">Baru pertama disini?</string>
+        <string name="log_screen_text_to_signup">Daftar dulu</string>
+
+        <!-- Signup screen -->
+        <string name="sign_screen_title">Daftar</string>
+        <string name="sign_screen_text_first_time">Sudah punya akun?</string>
+        <string name="sign_screen_text_to_login">Langsung masuk</string>
+    <!-- AUTH SCREEN -->
+
+    <!-- HOME SCREEN -->
+        <!-- Dashboard screen -->
+        <string name="home_screen_net_error">Waduh ada yang salah ini, sori bre :(</string>
+        <string name="home_screen_net_empty">Tidak ada cerita saat ini</string>
+
+        <!-- Detail screen -->
+        <string name="detail_story_screen_title">Detil</string>
+
+        <!-- Add stroy screen -->
+        <string name="add_story_screen_title">Buat cerita</string>
+        <string name="add_story_screen_text_desc">Deskripsi</string>
+        <string name="add_story_screen_textfield_desc">Simpan deskripsi disini</string>
+        <string name="add_story_screen_text_location">Dengan lokasi</string>
+        <string name="add_story_screen_text_upload_image">Unggah gambar</string>
+        <string name="add_story_screen_text_camera">Kamera</string>
+        <string name="add_story_screen_text_camera_desc">Ambil dari kamera</string>
+        <string name="add_story_screen_text_gallery">Galeri</string>
+        <string name="add_story_screen_text_gallery_desc">Pilih dari galeri</string>
+        <string name="add_story_screen_text_storage">Berkas</string>
+        <string name="add_story_screen_text_storage_desc">Cari dari penyimpanan internal</string>
+        <string name="add_story_screen_send_button">Pos</string>
+    <!-- HOME SCREEN -->
+
+    <!-- Date time -->
+    <string name="uploaded_on">Diunggah</string>
+    <string name="second_ago">detik lalu</string>
+    <string name="minutes_ago">menit lalu</string>
+    <string name="hours_ago">jam lalu</string>
+    <string name="days_ago">hari lalu</string>
+
+    <!-- Form validations -->
+    <string name="form_validation_username">Username hanya boleh huruf dan angka</string>
+    <string name="form_validation_email">Format pos el belum valid</string>
+    <string name="form_validation_password">Kata sandi minimal 8 karakter</string>
+
+    <!-- General strings -->
+    <string name="dialog_button_cancel">Batal</string>
+
+    <!-- Logout dialog -->
+    <string name="logout_label">Keluar</string>
+    <string name="logout_title">Yakin ingin keluar?</string>
+    <string name="logout_desc">Nanti bisa ketemu lagi :)</string>
+    <string name="logout_button">Iya, keluar</string>
+
+</resources>

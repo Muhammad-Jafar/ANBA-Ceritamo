@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AUTH SCREEN -->
+        <!-- Welcome screen -->
+        <string name="wel_screen_title">Welcome,</string>
+        <string name="wel_screen_desc">Ceritamo is place who you can share moments</string>
+        <string name="wel_screen_login">Login</string>
+        <string name="wel_screen_signup">Signup</string>
+        <string name="wel_screen_or">-- or --</string>
+        <string name="wel_title_first">Moment</string>
+        <string name="wel_title_second">Memory</string>
+        <string name="wel_title_third">Share</string>
+        <string name="wel_desc_first">Don\'t miss meaningful moments on your life</string>
+        <string name="wel_desc_second">Immortalize them so they can be remembered forever</string>
+        <string name="wel_desc_third">Share your moments to the world</string>
+
+        <!-- Login screen -->
+        <string name="log_screen_title">Login</string>
+        <string name="log_screen_text_name">User name</string>
+        <string name="log_screen_text_email">Email</string>
+        <string name="log_screen_text_password">Password</string>
+        <string name="log_screen_textfield_name">Your user name</string>
+        <string name="log_screen_textfield_email">email@example.com</string>
+        <string name="log_screen_textfield_password">Your password</string>
+        <string name="log_screen_text_first_time">First time around here?</string>
+        <string name="log_screen_text_to_signup">Signup first</string>
+
+        <!-- Signup screen -->
+        <string name="sign_screen_title">Signup</string>
+        <string name="sign_screen_text_first_time">Already have an account?</string>
+        <string name="sign_screen_text_to_login">Let\'s login </string>
+    <!-- AUTH SCREEN -->
+
+    <!-- HOME SCREEN -->
+        <!-- Dashboard screen -->
+        <string name="home_screen_net_error">Oops! something just happened, sorry bre :(</string>
+        <string name="home_screen_net_empty">No story recently</string>
+
+        <!-- Detail screen -->
+        <string name="detail_story_screen_title">Detail</string>
+
+        <!-- Add stroy screen -->
+        <string name="add_story_screen_title">Create story</string>
+        <string name="add_story_screen_text_desc">Description</string>
+        <string name="add_story_screen_textfield_desc">Put description here</string>
+        <string name="add_story_screen_text_location">With location</string>
+        <string name="add_story_screen_text_upload_image">Upload image</string>
+        <string name="add_story_screen_text_camera">Camera</string>
+        <string name="add_story_screen_text_camera_desc">Take from camera</string>
+        <string name="add_story_screen_text_gallery">Gallery</string>
+        <string name="add_story_screen_text_gallery_desc">Chose from gallery</string>
+        <string name="add_story_screen_text_storage">Internal Storage</string>
+        <string name="add_story_screen_text_storage_desc">Find from internal storage</string>
+        <string name="add_story_screen_send_button">Post</string>
+    <!-- HOME SCREEN -->
+
+    <!-- Date time -->
+
+    <string name="uploaded_on">Uploaded</string>
+    <string name="second_ago">second ago</string>
+    <string name="minutes_ago">minutes ago</string>
+    <string name="hours_ago">hours ago</string>
+    <string name="days_ago">days ago</string>
+
+    <!-- Form validations -->
+    <string name="form_validation_username">Only letters and numbers allowed</string>
+    <string name="form_validation_email">Email format not valid yet</string>
+    <string name="form_validation_password">Password must be at least 8 characters</string>
+
+    <!-- General strings -->
+    <string name="dialog_button_cancel">Cancel</string>
+
+    <!-- Logout dialog -->
+    <string name="logout_label">Logout</string>
+    <string name="logout_title">Are you sure want to logout?</string>
+    <string name="logout_desc">See ya :)</string>
+    <string name="logout_button">Yes, sure</string>
+
+</resources>
