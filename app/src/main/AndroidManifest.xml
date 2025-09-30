@@ -60,7 +60,7 @@
 
         <meta-data
                 android:name="com.google.android.geo.API_KEY"
-                android:value="AIzaSyBqSe2o72hGCveRbyww-fXsVO3sBWROGPs"/>
+                android:value="your secret key"/>
 
     </application>
 
