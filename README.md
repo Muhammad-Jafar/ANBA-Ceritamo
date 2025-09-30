@@ -1,5 +1,6 @@
 # ANBA Ceritamo
-This app crafted for submission of [Dicoding](https://dicoding.com) AAI (Application Android Intermediate) class, sponsored by IDCamp 2024 scholarship program
+This app crafted for submission of [Dicoding](https://dicoding.com) AAI (Application Android Intermediate) class, sponsored by IDCamp 2024 scholarship program. 
+My previous similar working project [Dicoding stories](https://github.com/Muhammad-Jafar/ANBA-StoriesApp).
 
 ## Build with
 - [Kotlin](https://kotlinlang.org/)
@@ -7,6 +8,7 @@ This app crafted for submission of [Dicoding](https://dicoding.com) AAI (Applica
 - [Koin - Dependency injection built with kotlin](https://insert-koin.io/docs/quickstart/android)
 - [Ktor - Asynchronous client and server applications built with kotlin](https://ktor.io/)
 - [MockK - Unit test library for kotlin](https://mockk.io/)
+- [Orbit - MVI design pattern for kotlin multi platform](https://orbit-mvi.org/)
 
 ## Features
 - Authentication (signup and login with email & password)
